@@ -1,0 +1,8 @@
+export const COLORS = {
+  PRIMARY: "#C2410C",
+  GRADIENT: ["#7C2D12", "#EA580C"],
+  BACKGROUND: "#F8FAFC",
+  TEXT_DARK: "#1E293B",
+  TEXT_MUTED: "#64748B",
+  WHITE: "#FFFFFF",
+};

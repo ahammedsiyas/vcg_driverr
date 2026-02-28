@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "TruckDriver",
+    "slug": "TruckDriver",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.jpeg",
+    "scheme": "truckdriverexpo",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "splash": {
+      "image": "./assets/images/icon-foreground.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1E3A8A"
+    },
+    "android": {
+      "usesCleartextTraffic": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon-foreground.png",
+        "backgroundColor": "#1E3A8A"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ],
+      
+      "predictiveBackGestureEnabled": false,
+      "package": "com.vcgtransport.driver",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyDsAVq5fw85qkvfSVzWzE60L_H_5yUGgZk"
+        }
+      }
+    },
+    "extra": {
+      "GOOGLE_MAPS_API_KEY": "AIzaSyDsAVq5fw85qkvfSVzWzE60L_H_5yUGgZk",
+      "router": {},
+      "eas": {
+        "projectId": "1fe230cb-9c01-4381-9e59-3b11dcee119a"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-web-browser",
+      "expo-font",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ],
+    "owner": "ahammed"
+  }
+}
